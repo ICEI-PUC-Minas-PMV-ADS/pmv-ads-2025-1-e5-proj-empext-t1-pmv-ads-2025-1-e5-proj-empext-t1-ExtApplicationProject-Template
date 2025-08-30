@@ -1,25 +1,29 @@
-# TÍTULO DO PROJETO
+# Sistema de Gerenciamento de Tarefas
 
-`CURSO`
+Análise e Desenvolvimento de Sistemas
 
-`DISCIPLINA`
+Eixo 5 - Projeto: Desenvolvimento de um Sistema Sociotécnico Inovador
 
-`SEMESTRE`
+5º semestre / 2025
 
-Descrever resumidamente, em um ou dois parágrafos, o projeto que está sendo desenvolvido.
+## 📌 Sobre o Projeto 
+O ** é um sistema web desenvolvido para facilitar o gerenciamento de tarefas e projetos, permitindo o controle de atividades, prioridades e prazos.
+
+A plataforma ajuda usuários e equipes a organizarem, acompanharem e otimizarem suas tarefas de forma eficiente.
+
+🔹 **Objetivo:**  Proporcionar uma solução acessível, intuitiva e colaborativa para gestão de atividades e projetos.
 
 ## Integrantes
 
-* Nome completo do aluno 1
-* Nome completo do aluno 2
-* Nome completo do aluno 3
-* Nome completo do aluno 4
+* Ariana Pereira Nascimento
+* Aaron Carvalho Balbino
+* Enzo Gomes Azevedo
+* Leonardo Rodrigues Barbosa Maia
 * Nome completo do aluno 5
-* Nome completo do aluno 6
 
 ## Orientador
 
-* Nome completo do professor orientador
+* Sandra Maria Silveira
 
 ## Instruções de utilização
 
